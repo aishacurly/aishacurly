@@ -4,7 +4,7 @@
 
 <br>
 
-**Junior DevOps Engineer** · Building Projects
+**DevOps Engineer** · Building Projects
   
 I'm passionate about automation, cloud-native technologies, and making DevOps accessible. 
 I love building and sharing knowledge with the community. 💻
